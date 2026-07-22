@@ -1,0 +1,1 @@
+Student Task Manager - Production-ready full-stack application with JWT authentication, task CRUD, priority/due-date filtering, linked tasks, and modern React + Node.js/Express/MongoDB stack with undo delete and overdue highlighting.
